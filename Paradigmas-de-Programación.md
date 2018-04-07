@@ -6,11 +6,11 @@ Un paradigma  de  programación indica  un  método  de  realizar cómputos y la
 
 Son todos aquellos que contienen un grupo de datos acompañados de una serie de instrucciones, con los cuales se le indica a la computadora cómo realizar una tarea específica. 
 
-**# Paradigma de programación Funcional ** 
+**#Paradigma de programación Funcional ** 
 
 Tienen como objetivo principal el uso de funciones matemáticas puras. El modelo funcional es muy parecido a una calculadora, el usuario introduce una expresión inicial y es evaluada por el lenguaje.
 
-**# Paradigma de programación Lógica**
+**#Paradigma de programación Lógica**
 
 Son aquellos que están basados en premisasy que a partir de esas reglas el programa nos retorna un valor verdadero.
 
