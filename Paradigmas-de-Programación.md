@@ -1,5 +1,5 @@
 Un paradigma  de  programación indica  un  método  de  realizar cómputos y la manera en que se deben estructurar y organizar las tareas que debe llevar a cabo un programa.
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8r82gy6jaAhVDwVkKHfrgC1AQjRx6BAgAEAU&url=https%3A%2F%2Fkevinldp.wordpress.com%2F&psig=AOvVaw2oSHI16LjADO2tDARsNAxt&ust=1523205071678800)
+
 **# Tipos de Paradigmas** 
 **## Paradigma de programación Imperativo**
 Son todos aquellos que contienen un grupo de datos acompañados de una serie de instrucciones, con los cuales se le indica a la computadora cómo realizar una tarea específica. 
